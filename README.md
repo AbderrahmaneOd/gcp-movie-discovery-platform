@@ -86,13 +86,6 @@ The backend publishes events to a Pub/Sub topic. A BigQuery subscription writes 
 - Node.js 24+
 - TMDB API Key
 
-### Clone the repository
-
-```bash
-git clone https://github.com/devops-bdarija/gcp-movie-discovery-platform.git
-cd gcp-movie-discovery-platform
-```
-
 ### Environment Setup
 
 1. **Backend environment variables** (`backend/.env`):
